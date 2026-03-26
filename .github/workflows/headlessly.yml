@@ -10,6 +10,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: dot-org-ai/id@6ecb453a23396880e84c65f3a20baf277907dbf8
+      - uses: dot-org-ai/id@v1
         with:
           tenant: 'clm_6c38d3b1ef7648b195355cc01bfff573'
